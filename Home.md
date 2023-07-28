@@ -1,13 +1,6 @@
 # Simple Trims
 _This wiki contains (in some cases **will** contain) a tutorial on how to use this mod, including Simple Trim Materials/Patterns, Definitions, Encoded Palettes, & File Structure._
 
-### Table of Contents
-- Simple Trim Materials
-    - Encoded Palettes
-    - Definition
-    - Embedded Translations
-
-
 # Simple Trim Materials
 Simple Trim Materials are what Simple Trims uses to generate everything needed for a trim material. The process of creating a Trim Material using Simple Trims requires at most two files: A palette, and a "defintion".
 
